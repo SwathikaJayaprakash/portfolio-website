@@ -1,0 +1,224 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swathika Jayaprakash | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="monogram">SJ</span>
+      <div>
+        <strong>Swathika Jayaprakash</strong>
+        <small>Coimbatore, Tamil Nadu</small>
+      </div>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Open menu">Menu</label>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="side-note">Open to internships in software development.</p>
+  </aside>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Swathika<br>Jayaprakash</h1>
+      <p class="role">Aspiring software engineer</p>
+      <p class="lead">Final-year Computer Science student who likes building things in Java, Python and JavaScript, and making them work properly on every screen.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I take on every task with confidence and I stay positive even when something doesn't work the first time. That attitude helps me keep debugging until it does.</p>
+      <p>I am studying Computer Science and Engineering, and I want to turn what I learn in class into real, working software. An internship is where I want to do that next.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <span class="years">2023 – 2027</span>
+        <div>
+          <h3>B.E. Computer Science and Engineering</h3>
+          <p>VSB College of Engineering Technical Campus, Coimbatore</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <div>
+          <dt>Programming</dt>
+          <dd><span>Java</span><span>Python</span><span>JavaScript</span></dd>
+        </div>
+        <div>
+          <dt>Web</dt>
+          <dd><span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>Grid</span></dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd><span>VS Code</span><span>Git</span><span>GitHub</span><span>Chrome DevTools</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Personal Portfolio</h3>
+          <p>This website. Built from scratch with HTML5 and CSS3, using Flexbox and Grid for a layout that works on desktop and mobile.</p>
+          <a href="#">View code</a>
+        </article>
+        <article>
+          <h3>Student Management System</h3>
+          <p>A Java program to add, search, update and delete student records.</p>
+          <a href="#">View code</a>
+        </article>
+        <article>
+          <h3>To-Do List App</h3>
+          <p>A JavaScript task list where you can add, tick off and remove tasks.</p>
+          <a href="#">View code</a>
+        </article>
+        <article>
+          <h3>Number Guessing Game</h3>
+          <p>A small Python game that gives hints until the player finds the number.</p>
+          <a href="#">View code</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <ul>
+          <li><span>Email</span><a href="mailto:swathikajayaprakash@gmail.com">swathikajayaprakash@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/swathika-jayaprakash">linkedin.com/in/swathika-jayaprakash</a></li>
+          <li><span>GitHub</span><a href="https://github.com/SwathikaJayaprakash">github.com/SwathikaJayaprakash</a></li>
+        </ul>
+        <form action="mailto:swathikajayaprakash@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required>
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" rows="4" required></textarea>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>© 2026 Swathika Jayaprakash</footer>
+  </main>
+</body>
+</html>
+
+style.css
+
+:root {
+  --ink: #1b2238;
+  --muted: #566079;
+  --paper: #f4f6fa;
+  --side: #1f2f5c;
+  --side-text: #e8ecf8;
+  --gold: #e8a317;
+  --line: #d3d9e6;
+  --side-w: 290px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { font-family: "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.65; }
+a { color: var(--side); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, .menu-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Sidebar (Flexbox) */
+.sidebar { position: fixed; inset: 0 auto 0 0; width: var(--side-w); background: var(--side); color: var(--side-text); padding: 2.5rem 1.8rem; display: flex; flex-direction: column; justify-content: space-between; }
+.brand { display: flex; flex-direction: column; gap: 1rem; }
+.monogram { width: 64px; height: 64px; display: grid; place-items: center; border: 2px solid var(--gold); border-radius: 50%; font-family: Georgia, serif; font-size: 1.5rem; color: var(--gold); }
+.brand strong { display: block; font-family: Georgia, serif; font-size: 1.25rem; line-height: 1.3; }
+.brand small { color: #a9b4d6; }
+nav { margin-top: 1.5rem; }
+nav ul { list-style: none; display: flex; flex-direction: column; gap: 0.2rem; }
+nav a { display: block; padding: 0.45rem 0 0.45rem 0.9rem; color: var(--side-text); text-decoration: none; border-left: 3px solid transparent; }
+nav a:hover, nav a:focus-visible { border-left-color: var(--gold); color: #fff; }
+.side-note { font-size: 0.9rem; color: #a9b4d6; }
+.menu-toggle, .menu-btn { display: none; }
+
+/* Main */
+main { margin-left: var(--side-w); padding: 0 clamp(1.5rem, 6vw, 5rem); }
+section { max-width: 760px; padding: 4.5rem 0 1rem; }
+h2 { font-family: Georgia, serif; font-size: 1.9rem; margin-bottom: 1.2rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--gold); display: inline-block; }
+h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+p { color: var(--muted); margin-bottom: 0.9rem; max-width: 62ch; }
+
+/* Hero */
+.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 2rem; }
+.hero h1 { font-family: Georgia, serif; font-size: clamp(2.8rem, 8vw, 5.2rem); line-height: 1.05; letter-spacing: -0.02em; }
+.role { font-size: 1.3rem; color: var(--ink); margin: 1.2rem 0 0.4rem; }
+.lead { max-width: 48ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1rem; }
+.btn { display: inline-block; padding: 0.7rem 1.4rem; background: var(--side); color: #fff; border: 2px solid var(--side); border-radius: 4px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--ink); border-color: var(--ink); }
+.btn.ghost { background: transparent; color: var(--side); }
+.btn.ghost:hover { background: var(--side); color: #fff; }
+
+/* Education */
+.edu { display: grid; grid-template-columns: 130px 1fr; gap: 1rem; }
+.years { font-weight: 600; color: var(--side); }
+
+/* Skills (Grid) */
+.skills { display: grid; gap: 1.4rem; }
+.skills > div { display: grid; grid-template-columns: 130px 1fr; gap: 1rem; align-items: start; }
+dt { font-weight: 600; padding-top: 0.2rem; }
+dd { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+dd span { padding: 0.25rem 0.8rem; border: 1px solid var(--line); background: #fff; border-radius: 4px; }
+
+/* Projects (Grid) */
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 2.5rem; }
+.projects article { border-top: 3px solid var(--side); padding-top: 0.9rem; }
+
+/* Contact (Grid) */
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.contact ul { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+.contact li span { display: block; font-weight: 600; }
+.contact a { word-break: break-all; }
+form { display: flex; flex-direction: column; gap: 0.4rem; }
+label { font-weight: 600; font-size: 0.95rem; }
+input, textarea { padding: 0.65rem; border: 1px solid var(--line); border-radius: 4px; font: inherit; background: #fff; }
+form .btn { align-self: flex-start; margin-top: 0.7rem; }
+footer { padding: 3rem 0 2rem; color: var(--muted); font-size: 0.9rem; }
+
+/* Tablet and mobile */
+@media (max-width: 860px) {
+  .sidebar { position: sticky; top: 0; width: 100%; inset: auto; padding: 0.8rem 1.2rem; z-index: 10; flex-direction: row; align-items: center; }
+  .side-note, .brand small { display: none; }
+  .brand { flex-direction: row; flex-wrap: wrap; align-items: center; width: 100%; gap: 0.8rem; }
+  .monogram { width: 42px; height: 42px; font-size: 1rem; }
+  .brand strong { font-size: 1.05rem; }
+  .menu-btn { display: block; margin-left: auto; padding: 0.4rem 0.9rem; border: 1px solid var(--gold); border-radius: 4px; color: var(--gold); cursor: pointer; }
+  nav { display: none; width: 100%; margin-top: 0.5rem; }
+  .menu-toggle:checked ~ nav { display: block; }
+  main { margin-left: 0; padding: 0 1.3rem; }
+  .hero { min-height: auto; padding: 3rem 0 1rem; }
+  section { padding-top: 3rem; }
+}
+@media (max-width: 600px) {
+  .edu, .skills > div, .projects, .contact { grid-template-columns: 1fr; }
+  .edu, .skills > div { gap: 0.3rem; }
+}
